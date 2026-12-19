@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Sendang Explore — portal informasi dan promosi potensi Desa Sendang, Donorojo, Pacitan."
+    />
+    <meta name="theme-color" content="#173f35" />
+    <title>Sendang Explore | Cerita dan Potensi Desa Sendang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="enhancements.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement-dot"></span> Mengenal lebih dekat potensi Desa
+      Sendang · Donorojo · Pacitan
+    </div>
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Navigasi utama">
+        <a class="brand" href="#top"
+          ><span class="brand-mark">SE</span
+          ><span><strong>Sendang</strong><small>EXPLORE</small></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#profil">Profil</a><a href="#wisata">Wisata</a
+          ><a href="#umkm">UMKM</a><a href="#program">Program</a
+          ><a href="#berita">Berita</a
+          ><a class="nav-cta" href="#kontak">Hubungi kami ↗</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div
+          class="hero-image"
+          role="img"
+          aria-label="Ilustrasi pemandangan alam"
+        ></div>
+        <div class="hero-shade"></div>
+        <div class="container hero-content">
+          <p class="eyebrow light">
+            <span></span> DESA SENDANG · DONOROJO · PACITAN
+          </p>
+          <h1>Setiap sudut punya<br /><em>cerita.</em></h1>
+          <p class="hero-copy">
+            Temukan informasi, potensi, dan cerita masyarakat Desa Sendang.
+            Sebuah ruang digital untuk mengenal desa dari dekat.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#wisata"
+              >Jelajahi potensi <span>↗</span></a
+            ><a class="text-link light-link" href="#profil"
+              >Kenali desa kami ↓</a
+            >
+          </div>
+        </div>
+        <div class="hero-note">
+          <span class="note-line"></span><span>RUANG CERITA DESA SENDANG</span>
+        </div>
+        <div class="hero-count">
+          <strong>01</strong><span> / POTENSI LOKAL</span>
+        </div>
+      </section>
+
+      <section class="intro section-pad" id="profil">
+        <div class="container">
+          <div class="intro-grid">
+            <div>
+              <p class="eyebrow"><span></span> SELAMAT DATANG</p>
+              <h2>Lebih dari sekadar<br /><em>sebuah tempat.</em></h2>
+            </div>
+            <div class="intro-copy">
+              <p class="lead" id="profileLead">
+                Sendang adalah rumah bagi cerita, budaya, usaha lokal, dan
+                potensi alam yang terus tumbuh.
+              </p>
+              <p id="profileDescription">
+                Sendang Explore merupakan media informasi dan promosi untuk
+                mengenal Desa Sendang, Kecamatan Donorojo, Kabupaten Pacitan.
+                Informasi profil desa dan data potensi akan ditampilkan
+                berdasarkan pendataan serta konfirmasi bersama pihak terkait.
+              </p>
+              <div id="profileDetails" class="profile-details"></div>
+              <a class="under-link" href="#kontak"
+                >Sampaikan informasi desa ↗</a
+              >
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>Sendang</strong><span>Desa</span></div>
+            <div class="stat">
+              <strong>Donorojo</strong><span>Kecamatan</span>
+            </div>
+            <div class="stat">
+              <strong>Pacitan</strong><span>Kabupaten · Jawa Timur</span>
+            </div>
+            <div class="stat stat-note">
+              <span
+                >Berangkat dari potensi lokal,<br />bertumbuh bersama
+                masyarakat.</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad directory-section" id="wisata">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> JELAJAHI POTENSI</p>
+              <h2>Temukan tempat<br /><em>dan pengalaman.</em></h2>
+            </div>
+            <p class="section-description">
+              Direktori destinasi dan potensi lokal yang dapat dijelajahi.
+              Informasi lokasi dipublikasikan setelah diverifikasi.
+            </p>
+          </div>
+          <div class="toolbar">
+            <input
+              id="tourismSearch"
+              type="search"
+              placeholder="Cari wisata atau potensi…"
+              aria-label="Cari wisata"
+            /><select id="tourismCategory" aria-label="Filter kategori">
+              <option value="">Semua kategori</option>
+              <option>Wisata alam</option>
+              <option>Budaya</option>
+              <option>Fasilitas</option>
+              <option>Potensi lainnya</option>
+            </select>
+          </div>
+          <div class="dynamic-grid" id="tourismList">
+            <div class="empty-card">
+              Data destinasi sedang disiapkan. Informasi akan muncul setelah
+              ditambahkan pengelola.
+            </div>
+          </div>
+          <div class="map-heading">
+            <div>
+              <p class="eyebrow"><span></span> PETA LOKASI</p>
+              <h3>Jelajahi melalui peta</h3>
+            </div>
+            <p>
+              Penanda hanya akan muncul jika koordinat lokasi sudah diperiksa.
+            </p>
+          </div>
+          <div
+            id="potentialMap"
+            class="map-frame"
+            aria-label="Peta potensi Desa Sendang"
+          ></div>
+        </div>
+      </section>
+
+      <section class="section-pad umkm-section" id="umkm">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> EKONOMI LOKAL</p>
+              <h2>Dari tangan warga,<br /><em>untuk semua.</em></h2>
+            </div>
+            <p class="section-description">
+              Etalase digital untuk mengenalkan produk, jasa, dan cerita pelaku
+              UMKM Desa Sendang.
+            </p>
+          </div>
+          <div class="toolbar">
+            <input
+              id="umkmSearch"
+              type="search"
+              placeholder="Cari nama usaha atau produk…"
+              aria-label="Cari UMKM"
+            /><select id="umkmCategory" aria-label="Filter UMKM">
+              <option value="">Semua kategori</option>
+              <option>Makanan & minuman</option>
+              <option>Kerajinan</option>
+              <option>Pertanian</option>
+              <option>Jasa</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div class="dynamic-grid" id="umkmList">
+            <div class="empty-card">
+              Belum ada profil UMKM yang dipublikasikan. Data usaha akan
+              ditampilkan setelah mendapat persetujuan pemilik.
+            </div>
+          </div>
+          <p class="editorial-note">
+            Informasi kontak dan foto usaha hanya ditampilkan dengan persetujuan
+            pemilik usaha.
+          </p>
+        </div>
+      </section>
+
+      <section class="program-section section-pad" id="program">
+        <div class="container program-grid">
+          <div class="program-intro">
+            <p class="eyebrow light"><span></span> KOLABORASI & PEMBERDAYAAN</p>
+            <h2>Langkah kecil,<br /><em>dampak bersama.</em></h2>
+            <p>
+              Catatan program, kegiatan masyarakat, dan kolaborasi yang
+              benar-benar berlangsung di Desa Sendang.
+            </p>
+          </div>
+          <div class="program-list" id="programList">
+            <div class="empty-card dark-empty">
+              Program dan dokumentasi akan ditampilkan setelah diverifikasi oleh
+              tim pengelola.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad stories-section" id="berita">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> KABAR & DOKUMENTASI</p>
+              <h2>Cerita yang terus<br /><em>bertumbuh.</em></h2>
+            </div>
+            <p class="section-description">
+              Kabar desa, artikel potensi, agenda, dan dokumentasi kegiatan.
+            </p>
+          </div>
+          <div class="toolbar">
+            <input
+              id="articleSearch"
+              type="search"
+              placeholder="Cari berita atau artikel…"
+              aria-label="Cari artikel"
+            /><select id="articleCategory" aria-label="Filter artikel">
+              <option value="">Semua kategori</option>
+              <option>Berita desa</option>
+              <option>Wisata</option>
+              <option>UMKM</option>
+              <option>Kegiatan</option>
+              <option>Artikel</option>
+            </select>
+          </div>
+          <div class="story-grid" id="articleList">
+            <div class="empty-card">Belum ada artikel yang dipublikasikan.</div>
+          </div>
+        </div>
+      </section>
+      <section class="gallery-band">
+        <div class="container gallery-inner">
+          <div>
+            <p class="eyebrow light"><span></span> GALERI DESA</p>
+            <h2>Momen dan wajah<br /><em>Desa Sendang.</em></h2>
+          </div>
+          <div class="gallery-grid" id="galleryList">
+            <div class="gallery-placeholder">
+              Galeri foto akan tersedia setelah dokumentasi diunggah.
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cta-section" id="kontak">
+        <div class="container cta-inner">
+          <p class="eyebrow light"><span></span> BERSAMA MEMBANGUN CERITA</p>
+          <h2>Punya cerita tentang<br /><em>Desa Sendang?</em></h2>
+          <p>
+            Bagikan informasi potensi, usaha, kegiatan, atau masukan untuk
+            pengembangan website.
+          </p>
+          <a class="button button-light" id="contactLink" href="mailto:"
+            >Hubungi pengelola ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-top">
+        <a class="brand brand-footer" href="#top"
+          ><span class="brand-mark">SE</span
+          ><span><strong>Sendang</strong><small>EXPLORE</small></span></a
+        >
+        <p>Merawat potensi lokal.<br />Membagikan cerita desa.</p>
+        <div class="footer-links">
+          <a href="#profil">Profil</a><a href="#wisata">Wisata</a
+          ><a href="#umkm">UMKM</a><a href="#berita">Berita</a
+          ><a href="admin.html">Admin</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> Sendang Explore</span
+        ><span>Media informasi dan promosi potensi Desa Sendang</span
+        ><a href="#top">Kembali ke atas ↑</a>
+      </div>
+      <div class="container disclaimer">
+        Media ini bukan situs resmi pemerintah desa kecuali telah memperoleh
+        persetujuan dan pengelolaan resmi. Data dan dokumentasi harus
+        diverifikasi sebelum dipublikasikan.
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="config.js"></script>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

@@ -1,4 +1,4 @@
-# sendang-explore.# Sendang Explore — paket siap dijalankan
+# Sendang Explore — paket siap dijalankan
 
 Website informasi dan promosi potensi Desa Sendang, Kecamatan Donorojo, Kabupaten Pacitan. Menggunakan HTML, CSS, Vanilla JavaScript ES Modules, Supabase, dan Leaflet.
 
